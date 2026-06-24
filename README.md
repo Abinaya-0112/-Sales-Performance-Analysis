@@ -6,3 +6,4 @@ Excel formulas, Pivot Tables, and charts are used for analysis and visualization
 A dashboard is created to display key performance indicators and interactive insights.
 The analysis helps in improving marketing strategies, pricing decisions, and inventory planning.
 
+<img width="1225" height="480" alt="ABC _ Dashboard" src="https://github.com/user-attachments/assets/2e08f847-8c9c-4d45-9c6c-a9442f4c12f1" />
